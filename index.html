@@ -1,0 +1,19 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#111717"><title>УТИЛЬ: Последняя смена</title><link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css?v=1"></head>
+<body><main id="stage"><div id="canvas-host"></div><div class="vignette"></div>
+<section id="hud" hidden>
+ <div class="topline"><span class="badge"><i></i> УТИЛЬ <span>/</span> ТЕРМИНАЛ 06</span><button id="pauseBtn" class="bare" aria-label="Пауза">Ⅱ</button></div>
+ <div class="job"><span class="eyebrow" id="chapterNum"></span><h2 id="chapterTitle"></h2><p id="objective"></p><progress id="quota" max="1" value="0"></progress><p id="route"></p></div>
+ <div class="assets"><div><span>В РУКАХ</span><b id="hands">0 / 0</b></div><div><span>ТЕЛЕЖКА</span><b id="cargo">0 / 0</b></div><div><span>РУДА</span><b id="vault">0</b></div><div><span>КРЕДИТЫ</span><b id="credits">0</b></div></div>
+ <div id="pointer" aria-hidden="true">+</div><div id="actionHint"></div><div id="flash" role="status" hidden></div>
+ <div id="tip"><kbd>WASD</kbd> ходить <kbd>ЛКМ</kbd> добывать <kbd>E</kbd> взаимодействовать <kbd>Tab</kbd> планшет</div>
+ <div id="touchUI"><div id="stick" aria-label="Движение"><i></i></div><div class="touchBtns"><button id="touchMine" type="button">Добыть</button><button id="touchUse" type="button">E</button><button id="touchDesk" type="button">Планшет</button></div></div>
+</section>
+<section id="cover" class="sheet cover"><div class="coverContent"><div class="brand"><b>■</b> УТИЛЬ / ПОДЗЕМНЫЙ КОМБИНАТ</div><div class="classify"><i></i> ЛИЧНОЕ ДЕЛО <b>№ 006</b></div>
+  <h1>Последняя<br><em>смена<span>.</span></em></h1>
+  <p>Город пережил конец света. Твой работодатель пережил город.</p>
+  <div class="coverActions"><button id="start" type="button" class="primary">Начать смену <b>↗</b></button><button id="controls" type="button" class="line">Управление</button></div>
+  <div class="coverFoot"><span>ВИД ОТ ПЕРВОГО ЛИЦА</span><span>ПРОГРЕСС ХРАНИТСЯ В БРАУЗЕРЕ</span></div>
+ </div><aside class="coverStrip" aria-hidden="true">СЕКТОР &nbsp;06<br><br>КОНТРАКТ &nbsp;АКТИВЕН</aside></section>
+<div id="shade" hidden></div><section id="panel" class="sheet panel" role="dialog" aria-modal="true" aria-labelledby="panelTitle" hidden><div class="panelHead"><div><span class="eyebrow">ТЕРМИНАЛ СМЕНЫ</span><h2 id="panelTitle"></h2></div><button id="close" class="bare" aria-label="Закрыть">×</button></div><nav id="tabs" aria-label="Разделы планшета"></nav><div id="body"></div></section>
+<section id="sceneText" aria-live="polite" hidden><span class="eyebrow" id="sceneIndex"></span><h2 id="sceneTitle"></h2><div class="dialogue"><b id="speaker"></b><p id="speech"></p></div><div class="sceneActions"><button id="next" class="primary" type="button">Дальше <b>↵</b></button><button id="skip" class="line" type="button">Пропустить</button></div></section>
+<div id="error" role="alert" hidden>Не удалось запустить 3D. Включи аппаратное ускорение/WebGL в браузере или открой игру в Chrome, Edge или Safari.</div></main><script type="module" src="game.mjs?v=1"></script></body></html>
